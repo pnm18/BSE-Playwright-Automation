@@ -1,8 +1,9 @@
 {
   "name": "bse-playwright-automation",
   "version": "1.0.0",
-  "description": "",
+  "description": "This is my Personal Playwright Automation Project for BSE",
   "main": "index.js",
+  "type": "module",
   "scripts": {},
   "keywords": [],
   "author": "",
