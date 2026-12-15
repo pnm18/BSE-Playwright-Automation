@@ -1,10 +1,14 @@
 import{test, expect} from '@playwright/test';
 import { HomePage } from '../pages/HomePage';
+import stocks from '../test-data/stocks.json';  
 
-test('Searching reliance shows relaince inductries in the suggestion', async ({page}) => {
+
+for (const stock of stocks.validStocks) {
+test(`Searching ${stock} shows in the suggestion`, async ({page}) => {
     const home = new HomePage(page);
     await home.open();
-    await home.searchStock('Reliance');
-    await expect(home.suggestion('Reliance Industries')).toBeVisible();
+    await home.searchStock(stock);
+    await expect(home.suggestion (stock)).toBeVisible();
 });
+}
 

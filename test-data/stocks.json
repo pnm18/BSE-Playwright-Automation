@@ -1,4 +1,4 @@
 {
     "validStocks": ["Reliance", "TCS", "Infosys", "HDFC"],
-    "invalidStock": "xyzxyz123",
+    "invalidStock": "xyzxyz123"
 }
